@@ -16,9 +16,7 @@ const Navbar = () => {
       <MyNavLink to={"/"}>Home</MyNavLink>
       <MyNavLink to={"/blogs"}>Blogs</MyNavLink>
       <MyNavLink to={"/about"}>About</MyNavLink>
-      <MyNavLink to={"/about"}>About</MyNavLink>
       <MyNavLink to={"/contact"}>Contact</MyNavLink>
-      <MyNavLink to={"/profile"}>profile</MyNavLink>
     </>
   );
 
