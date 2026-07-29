@@ -1,6 +1,8 @@
 import { createBrowserRouter } from "react-router";
 import MainLayout from "../Layout/MainLayout";
 import Home from "../pages/Home/Home";
+import Blogs from "../pages/Blogs/Blogs";
+import BlogDetails from "../pages/BlogDetails/BlogDetails";
 
 const router = createBrowserRouter([
   {
@@ -11,7 +13,8 @@ const router = createBrowserRouter([
         index: true,
         element: <Home></Home>,
       },
-      { path: "/blogs", element: <h2>blogs</h2> },
+      { path: "/blogs", element: <Blogs></Blogs> },
+      { path: "/blog/:id", element: <BlogDetails></BlogDetails> },
       { path: "/about", element: <h2>about</h2> },
       { path: "/contact", element: <h2>contact</h2> },
     ],

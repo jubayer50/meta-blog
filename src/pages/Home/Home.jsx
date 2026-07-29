@@ -1,9 +1,12 @@
 import Banner from "../../Components/Banner/Banner";
+import BlogList from "../../Components/Blogs/BlogList";
 
 const Home = () => {
   return (
     <div className="max-w-7xl mx-auto px-3 my-16">
       <Banner></Banner>
+
+      <BlogList></BlogList>
     </div>
   );
 };
