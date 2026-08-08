@@ -90,38 +90,46 @@ const About = () => {
               alt=""
               className="w-32 h-32 border-2 border-secondary rounded-full object-cover object-top mx-auto"
             />
-            <p className="text-xl font-semibold">Jhon Doe</p>
-            <p>CEO</p>
+            <div>
+              <p className="text-xl font-semibold">Olivia Carter</p>
+              <p>CEO</p>
+            </div>
           </div>
 
           <div className="bg-white rounded-md hover:scale-95 duration-200 transition-all p-6 text-center shadow-md space-y-3">
             <img
-              src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e"
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2"
               alt=""
               className="w-32 h-32 border-2 border-secondary rounded-full object-cover object-top mx-auto"
             />
-            <p className="text-xl font-semibold">Jhon Doe</p>
-            <p>CEO</p>
+            <div>
+              <p className="text-xl font-semibold">Emily Roberts</p>
+              <p>HR</p>
+            </div>
           </div>
 
           <div className="bg-white rounded-md hover:scale-95 duration-200 transition-all p-6 text-center shadow-md space-y-3">
             <img
-              src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e"
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d"
               alt=""
               className="w-32 h-32 border-2 border-secondary rounded-full object-cover object-top mx-auto"
             />
-            <p className="text-xl font-semibold">Jhon Doe</p>
-            <p>CEO</p>
+            <div>
+              <p className="text-xl font-semibold">Jhon Doe</p>
+              <p>COO</p>
+            </div>
           </div>
 
           <div className="bg-white rounded-md hover:scale-95 duration-200 transition-all p-6 text-center shadow-md space-y-3">
             <img
-              src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e"
+              src="https://plus.unsplash.com/premium_photo-1688572454849-4348982edf7d"
               alt=""
-              className="w-32 h-32 border-2 border-secondary rounded-full object-cover object-top mx-auto"
+              className="w-32 h-32 border-2 border-secondary rounded-full object-cover object-center mx-auto"
             />
-            <p className="text-xl font-semibold">Jhon Doe</p>
-            <p>CEO</p>
+            <div>
+              <p className="text-xl font-semibold">Amelia Wilson</p>
+              <p>MD</p>
+            </div>
           </div>
         </div>
       </div>
