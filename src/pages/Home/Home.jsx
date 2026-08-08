@@ -1,5 +1,6 @@
 import Banner from "../../Components/Banner/Banner";
 import BlogList from "../../Components/Blogs/BlogList";
+import NewsLatter from "../../Components/NewsLatter/NewsLatter";
 
 const Home = () => {
   return (
@@ -7,6 +8,8 @@ const Home = () => {
       <Banner></Banner>
 
       <BlogList></BlogList>
+
+      <NewsLatter></NewsLatter>
     </div>
   );
 };
