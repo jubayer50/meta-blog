@@ -1,14 +1,17 @@
 import { Outlet } from "react-router";
 import Navbar from "../Components/Navbar/Navbar";
+import Footer from "../Components/Footer/Footer";
 
 const MainLayout = () => {
   return (
     <div>
       <Navbar></Navbar>
 
-      <Outlet></Outlet>
+      <main className="min-h-screen">
+        <Outlet></Outlet>
+      </main>
 
-      <h2>Footer</h2>
+      <Footer></Footer>
     </div>
   );
 };
