@@ -7,6 +7,7 @@ import About from "../pages/About/About";
 import ContactPage from "../pages/Contact/Contact";
 import AddBlogPage from "../pages/AddBlog/AddBlog";
 import ManageBlogs from "../pages/ManageBlogls/ManageBlogs";
+import BlogEditPage from "../pages/BlogEditPage/BlogEditPage";
 
 const router = createBrowserRouter([
   {
@@ -21,6 +22,7 @@ const router = createBrowserRouter([
       { path: "/blog/:id", element: <BlogDetails></BlogDetails> },
       { path: "/add-blog", element: <AddBlogPage></AddBlogPage> },
       { path: "/manage-blogs", element: <ManageBlogs></ManageBlogs> },
+      { path: "/blogs/edit/:id", element: <BlogEditPage></BlogEditPage> },
       { path: "/about", element: <About></About> },
       { path: "/contact", element: <ContactPage></ContactPage> },
     ],
