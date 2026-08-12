@@ -17,6 +17,7 @@ const router = createBrowserRouter([
       },
       { path: "/blogs", element: <Blogs></Blogs> },
       { path: "/blog/:id", element: <BlogDetails></BlogDetails> },
+      { path: "/add-blog", element: <h2>All blog page</h2> },
       { path: "/about", element: <About></About> },
       { path: "/contact", element: <ContactPage></ContactPage> },
     ],

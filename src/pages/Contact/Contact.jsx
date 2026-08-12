@@ -2,10 +2,10 @@ import emailImage from "../../assets/contact-animation.gif";
 
 const ContactPage = () => {
   return (
-    <div className="max-w-7xl px-4 mx-auto mt-6">
-      <h2 className="text-center font-bold text-2xl mb-8">Get In Touch</h2>
+    <div className="max-w-7xl px-4 mx-auto my-16">
+      <h2 className="text-center font-bold text-2xl mb-12">Get In Touch</h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
         <div className="">
           <img src={emailImage} alt="Email gif" className="w-44" />
           <div className="mt-4 space-y-3">
