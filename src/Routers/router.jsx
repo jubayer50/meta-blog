@@ -4,6 +4,7 @@ import Home from "../pages/Home/Home";
 import Blogs from "../pages/Blogs/Blogs";
 import BlogDetails from "../pages/BlogDetails/BlogDetails";
 import About from "../pages/About/About";
+import ContactPage from "../pages/Contact/Contact";
 
 const router = createBrowserRouter([
   {
@@ -17,7 +18,7 @@ const router = createBrowserRouter([
       { path: "/blogs", element: <Blogs></Blogs> },
       { path: "/blog/:id", element: <BlogDetails></BlogDetails> },
       { path: "/about", element: <About></About> },
-      { path: "/contact", element: <h2>contact</h2> },
+      { path: "/contact", element: <ContactPage></ContactPage> },
     ],
   },
 ]);
